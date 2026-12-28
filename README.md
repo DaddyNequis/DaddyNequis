@@ -1,9 +1,3 @@
-<p align="center">
-  <img alt="spinning skull" src="gifs/spinning-skull.gif"/>
-  <img alt="smoking skull" src="gifs/smoking-skull.gif"/>
-  <img alt="spinning skull" src="gifs/spinning-skull.gif"/>
-</p>
-
 <pre>
 ░░▒▒▓▓████████████████████████████████████████████████████████████████████▓▓▒▒░░
 
