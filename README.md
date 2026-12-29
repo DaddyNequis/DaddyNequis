@@ -28,15 +28,15 @@ Proceed with caution.
 
 ┌─────────────────────────────────[ RELEASES ]─────────────────────────────────┐
 │                                                                              │
-│  [1] <a href="https://github.com/DaddyNequis/ward3n">ward3n</a> .................................................... C / RP2040  │
+│  [1] <a href="https://github.com/nullrid3r/ward3n">ward3n</a> .................................................... C / RP2040  │
 │      PIV security key firmware for the RP2040 Zero. Shows up as a USB smart  │
 │      card on macOS. Nothing gets signed until you press the button.          │
 │                                                                              │
-│  [2] <a href="https://github.com/DaddyNequis/HeatMapHero">HeatMapHero</a> ................................................... Python  │
+│  [2] <a href="https://github.com/nullrid3r/HeatMapHero">HeatMapHero</a> ................................................... Python  │
 │      Walk around, click the floor plan, find where your WiFi goes to die.    │
 │      RSSI, latency, jitter, packet loss and throughput as heat maps.         │
 │                                                                              │
-│  [3] <a href="https://github.com/DaddyNequis/ESPSleepyToggle">ESPSleepyToggle</a> .......................................... C++ / ESP32  │
+│  [3] <a href="https://github.com/nullrid3r/ESPSleepyToggle">ESPSleepyToggle</a> .......................................... C++ / ESP32  │
 │      One-button deep sleep and wake for ESP32. Long press to sleep, long     │
 │      press again to prove you really meant to wake it up.                    │
 │                                                                              │
